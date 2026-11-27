@@ -180,7 +180,7 @@ Maximizes profit (revenue minus cost) over the technology set subject
 to producing at least observed outputs using at most observed inputs.
 Returns the ratio of observed profit to maximum profit.  Bounded under
 all RTS assumptions because the input constraint X{it:lambda} <= x_o
-limits the scale of activity.{p_end}
+limits the scale of activity.
 All price variables and every evaluated DMU's observed profit must be strictly
 positive. Zero or negative profit requires a separately specified
 directional/Nerlovian measure and is not silently converted to a ratio.{p_end}
