@@ -921,7 +921,8 @@ optimality certificate. {cmd:weakmatrix} requires matsize >= max(N,m,s,q,10);
 without it N-by-N intensity matrices are not stored.
 
 {phang}
-{bf:Weak-disposal gap recovery.}
+{bf:Weak-disposal gap recovery.}{p_end}
+
 {pstd}
 For joint weak-disposal VRS with {cmd:direction(x)}, after unsuccessful primal
 representations the simplex route may validate a dual upper bound and the
